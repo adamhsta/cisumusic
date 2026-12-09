@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/colours.css" id="colours">
+    <script rel="script" src="script.js"></script>
+    <title>cisumusic</title>
+</head>
+<body>
+    <nav class="navbar">
+    <div id="links" class="nav">
+        <a href="index.html">Home</a>
+        <a href="Lessons.html">Lessons</a>
+        <a href="Instruments.html">Instruments</a>
+    </div>
+    <div id="name" class="nav">
+        <h1>cisumusic</h1>
+    </div>
+    <div id="colour-types" class="nav">
+        <span>I am a: </span>
+        <button class="themeButton" onclick="setTheme('css/colours.css')">Adult</button>
+        <button class="themeButton" onclick="setTheme('css/babyColours.css')">Child</button>
+    </div>
+</nav>
+    <main class="store-container">
+        <section class="category-section">
+            <h2 class="category-title">New Instruments</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                <img class="displayinstrument" src="images/KamenRiderGuitar.png" alt="V-Tech guitar">
+                    <div class="card-body">
+                        <h3>V-Tech Guitar</h3>
+                        <p class="price">$600.99</p>
+                        <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/VTechSound.mp3')">&#x1F50A</button>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img class="displayinstrument" src="images/GuitarHeroController.jpg" alt="GuitarHero Controller">
+                    <div class="card-body">
+                        <h3>Guitar hero controller</h3>
+                        <p class="price">$49.99</p>
+                         <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/GuitarHeroNoise.ogg')">&#x1F50A</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">Used Instruments</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img class="displayinstrument" src="images/DestroyedInstrument.jpg" alt="Destroyed guitar">
+                    <div class="card-body">
+                        <h3>Near mint trombone</h3>
+                        <p class="price"><span class="sale-price">$149.99</span> $139.99</p>
+                         <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/MintTromboneSound.mp3')">&#x1F50A</button>
+                        </div>
+                </div>
+                </div>
+                <div class="product-card">
+                    <img class="displayinstrument" src="images/SlightyUsedGuitar.jpg" alt="Destroyed brass instrument">
+                    <div class="card-body">
+                        <h3>Slightly used guitar</h3>
+                    <p class="price"><span class="sale-price">$199.99</span> $189.99</p>
+                     <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/UsedGuitarSound.wav')">&#x1F50A</button>
+                        </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">Clearance</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img class="displayinstrument" src="images/WeirdInstrument.jpg" alt="Serpent horn">
+                    <div class="card-body">
+                        <h3>I have no idea what this is</h3>
+                        <p class="price"><span class="sale-price">$149.99</span> $249.99</p>
+                         <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/WeirdThing.mp3')">&#x1F50A</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img class="displayinstrument" src="images/BonnieVGuitar.jpg" alt="Bonnie guitar">
+                    <div class="card-body">
+                        <h3>Bonnie's guitar</h3>
+                        <p class="price"><span class="sale-price">$149.99</span> $5.00</p>
+                         <div class="purchaseAndAudio">
+                            <button class="buy-btn">Buy</button>
+                            <button class="buy-btn" onclick="previewInstrument('audio/BonnieSound.ogg')">&#x1F50A</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+           
+    </main>
+    <footer>
+        <h2>Contact</h2>
+        <div class="info">
+            <p>Phone:+1 (999)-999-9999</p>
+            <p>Email: cisumusic@gmail.com</p>
+            <p>Address: 1234 Street Townville</p>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!--
+Images References
+bonnie guitar-https://www.ebay.ca/itm/305516917566
+
+vetch guitar-https://www.walmart.ca/en/ip/VTech-Kidi-Star-Rockstar-Guitar-to-Make-Music-Build-a-Band-Play-Games-More-for-kids-English-Version-5-Years/45FY7SIRK3ZC
+
+destroyed guitar-https://www.istockphoto.com/photo/broken-acoustic-guitar-smashed-to-pieces-frustrated-angry-musician-gm1141751226-306006579
+
+guitar hero controller:https://www.amazon.ca/DOYO-Guitar-Controller-Wireless-Games/dp/B09Q5X1KN5
+
+ruined brass instrument: https://www.theguardian.com/artanddesign/2015/nov/20/susan-philipsz-war-damaged-musical-instruments-review-tate-britain
+
+curved horn thing: https://www.123rock.net/worlds-unusual-instruments/
+
+Sound References
+Guitarhero Controller-GUITAR LOOP WITH KICK by S0LKER -- https://freesound.org/s/819899/ -- License: Attribution 4.0
+
+Ruined brass instrument-custom_metal_crash_with_glass_debris_03022026 by Artninja -- https://freesound.org/s/847085/ -- License: Attribution 4.0
+
+Destroyed Guitar-heavy_crate_smash.wav by Srehpog -- https://freesound.org/s/31625/ -- License: Attribution 3.0
+
+Vtech guitar noise-https://www.youtube.com/watch?v=jNY_wLukVW0
+
+Weird instrument noise-https://www.youtube.com/watch?v=A_Gj-RJeeng
+
+https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/
+
+-->

@@ -1,0 +1,66 @@
+.adult {
+    display:none;
+}
+
+
+/* adult/child mode settings */
+/* actually the colors */
+
+
+footer {
+    background-color: #5e59fb;
+}
+nav {
+    background-color: #cbcbff;
+}
+
+nav a:link {
+    color:#afabff;
+}
+
+nav a:hover {
+    color:#feffcb;
+}
+
+.themeButton {
+    background-color: #afabff;
+}
+.themeButton:hover {
+    background-color: #feffcb;
+}
+
+.about-us {
+    border-color: #cbcbff;
+}
+
+#name h1 {
+    color: #5e59fb;
+}
+
+.lesson-form input, .lesson-form select{
+    border-color: #5e59fb;
+}
+
+.buy-btn:hover{
+    background-color: #afabff;
+}
+
+.category-title{
+    border-color: #afabff;
+ }
+
+.price {
+    color:#afabff;
+}
+
+.sale-price {
+     color:#feffcb;
+}
+
+.buy-btn{
+    background-color: #5e59fb;
+}
+
+.product-card {
+     border:1px solid #5e59fb;
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/colours.css" id="colours">
+    <script src="script.js"></script>
+    <title>cisumusic</title>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div id="links" class="nav">
+            <a href="index.html">Home</a>
+            <a href="Lessons.html">Lessons</a>
+            <a href="Instruments.html">Instruments</a>
+        </div>
+        <div id="name" class="nav">
+            <h1>cisumusic</h1>
+        </div>
+        <div id="colour-types" class="nav">
+            <span>I am a: </span>
+            <button class="themeButton" onclick="setTheme('css/colours.css')">Adult</button>
+            <button class="themeButton" onclick="setTheme('css/babyColours.css')">Child</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="lesson-container">
+            <form class="lesson-form">
+                <h2>book a lesson now</h2>
+                <h3>please</h3>
+                <label for="student-name">Name:</label>
+                <input type="text" id="student-name" name="name" required>
+
+                <label for="email">
+                    <span class="adult">Email:</span> 
+                    <span class="child">Parent or guardian's email:</span>
+                </label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" required>
+                
+                <label for="Instruments">Instrument:</label>
+                <select name="Instruments" id="Instruments">
+                    <option value="xylophone">xylophone</option>
+                    <option value="2 bongos">2 bongos</option>
+                    <option value="triangle">triangle</option>
+                    <option value="ocarina">ocarina</option>
+                    <option value="pan flute">pan Flute</option>
+                    <option value="jaw harp">jaw Harp</option>
+                    <option value="guitar hero controller">guitar hero controller</option>
+                    <option value="guitar">"guitar"</option>
+                </select>
+                <input type="submit" id="submit" name="submit">
+            </form>
+            <div class="lesson-image">
+                <img src="images/Lessons.jpg" alt="Music lessons">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Contact</h2>
+        <div class="info">
+            <p>Phone: +1 (999)-999-9999</p>
+            <p>Email: cisumusic@gmail.com</p>
+            <p>Address: 1234 Street Townville</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+<!--
+Image Reference
+
+guy playing drums: https://rolandcorp.com.au/blog/drums-late-beginner
+
+-->
